@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SlideForge</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-brand">
+            <h1 class="logo">SlideForge</h1>
+            <span class="tagline">Compile presentations from templates</span>
+        </div>
+        <button class="btn btn-small" id="settings-toggle">Settings</button>
+    </header>
+
+    <main class="main">
+        <!-- Settings Panel -->
+        <aside class="settings-panel" id="settings-panel" hidden>
+            <div class="panel-header">
+                <h2>Settings</h2>
+                <button class="btn-icon" id="settings-close">&times;</button>
+            </div>
+            <div class="panel-content">
+                <!-- Populated by settings-ui.js -->
+            </div>
+        </aside>
+
+        <!-- Stepper -->
+        <nav class="stepper" id="stepper">
+            <div class="step" data-step="1"><span class="step-number">1</span><span class="step-label">Import</span></div>
+            <div class="step" data-step="2"><span class="step-number">2</span><span class="step-label">Annotate</span></div>
+            <div class="step" data-step="3"><span class="step-number">3</span><span class="step-label">Rules</span></div>
+            <div class="step" data-step="4"><span class="step-number">4</span><span class="step-label">Generate</span></div>
+            <div class="step" data-step="5"><span class="step-number">5</span><span class="step-label">Preview</span></div>
+            <div class="step" data-step="6"><span class="step-number">6</span><span class="step-label">Export</span></div>
+        </nav>
+
+        <!-- Step Content -->
+        <div class="step-content" id="step-content">
+            <!-- Populated dynamically -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>SlideForge &mdash; Open source presentation compiler</p>
+    </footer>
+
+    <!-- JSZip -->
+    <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
+
+    <!-- App modules (order matters) -->
+    <script src="js/storage.js" defer></script>
+    <script src="js/color-utils.js" defer></script>
+    <script src="js/slide-renderer.js" defer></script>
+    <script src="js/app.js" defer></script>
+    <script src="js/pptx-parser.js" defer></script>
+    <script src="js/block-inferrer.js" defer></script>
+    <script src="js/slideforge-io.js" defer></script>
+    <script src="js/annotation-ui.js" defer></script>
+    <script src="js/rule-dsl.js" defer></script>
+    <script src="js/rule-engine.js" defer></script>
+    <script src="js/rule-ui.js" defer></script>
+    <script src="js/schema.js" defer></script>
+    <script src="js/providers.js" defer></script>
+    <script src="js/prompt.js" defer></script>
+    <script src="js/validator.js" defer></script>
+    <script src="js/renderer.js" defer></script>
+    <script src="js/exporter.js" defer></script>
+</body>
+</html>

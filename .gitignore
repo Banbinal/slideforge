@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test output
+*.log
+test-results/
+coverage/
+
+# Build artifacts
+dist/
+build/
+*.min.js
+*.min.css
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Debug/dev files
+js/debug-panel.js
+run-tests.js
+tests.html
+
+# Test artifacts
+penguins_check/
+temp_generated/
+*.pptx
+*.slideforge
+
+# Dev files
+brief.md
+docs/
+.claude/
+package.json
+package-lock.json
